@@ -1,0 +1,117 @@
+{
+  "subject": "English",
+  "durationMinutes": 10,
+  "totalQuestions": 10,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Choose the correct spelling.",
+      "options": {
+        "A": "Recieve",
+        "B": "Receive",
+        "C": "Receeve",
+        "D": "Receve"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "question": "Synonym of Happy?",
+      "options": {
+        "A": "Sad",
+        "B": "Angry",
+        "C": "Joyful",
+        "D": "Weak"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 3,
+      "question": "Antonym of Strong?",
+      "options": {
+        "A": "Powerful",
+        "B": "Weak",
+        "C": "Brave",
+        "D": "Bold"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 4,
+      "question": "A noun is a?",
+      "options": {
+        "A": "Person, place or thing",
+        "B": "Action word",
+        "C": "Describing word",
+        "D": "Joining word"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 5,
+      "question": "Verb in the sentence 'She runs fast'?",
+      "options": {
+        "A": "She",
+        "B": "Fast",
+        "C": "Runs",
+        "D": "The"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 6,
+      "question": "Plural of Child?",
+      "options": {
+        "A": "Childs",
+        "B": "Children",
+        "C": "Childes",
+        "D": "Childrens"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 7,
+      "question": "Choose the adjective.",
+      "options": {
+        "A": "Run",
+        "B": "Quickly",
+        "C": "Beautiful",
+        "D": "And"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 8,
+      "question": "Past tense of Go?",
+      "options": {
+        "A": "Goed",
+        "B": "Gone",
+        "C": "Went",
+        "D": "Going"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 9,
+      "question": "Which is a pronoun?",
+      "options": {
+        "A": "School",
+        "B": "Teacher",
+        "C": "He",
+        "D": "Table"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 10,
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "She are happy.",
+        "B": "She is happy.",
+        "C": "She am happy.",
+        "D": "She be happy."
+      },
+      "correctAnswer": "B"
+    }
+  ]
+}

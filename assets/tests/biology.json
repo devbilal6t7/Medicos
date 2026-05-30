@@ -1,0 +1,117 @@
+{
+  "subject": "Biology",
+  "durationMinutes": 10,
+  "totalQuestions": 10,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Basic unit of life?",
+      "options": {
+        "A": "Tissue",
+        "B": "Cell",
+        "C": "Organ",
+        "D": "Atom"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "question": "DNA stands for?",
+      "options": {
+        "A": "Deoxyribonucleic Acid",
+        "B": "Dynamic Nuclear Acid",
+        "C": "Digital Nucleic Acid",
+        "D": "Double Nuclear Acid"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 3,
+      "question": "Largest organ in the human body?",
+      "options": {
+        "A": "Heart",
+        "B": "Brain",
+        "C": "Skin",
+        "D": "Liver"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 4,
+      "question": "Photosynthesis occurs in?",
+      "options": {
+        "A": "Mitochondria",
+        "B": "Nucleus",
+        "C": "Chloroplast",
+        "D": "Ribosome"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "question": "Human blood is red because of?",
+      "options": {
+        "A": "Platelets",
+        "B": "Hemoglobin",
+        "C": "Plasma",
+        "D": "WBCs"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 6,
+      "question": "Human heart has how many chambers?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Which organ purifies blood?",
+      "options": {
+        "A": "Kidney",
+        "B": "Lungs",
+        "C": "Brain",
+        "D": "Skin"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Plants absorb which gas?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Nitrogen",
+        "C": "Carbon Dioxide",
+        "D": "Hydrogen"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 9,
+      "question": "Study of living organisms?",
+      "options": {
+        "A": "Physics",
+        "B": "Biology",
+        "C": "Chemistry",
+        "D": "Geology"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 10,
+      "question": "Largest bone in the body?",
+      "options": {
+        "A": "Femur",
+        "B": "Tibia",
+        "C": "Radius",
+        "D": "Ulna"
+      },
+      "correctAnswer": "A"
+    }
+  ]
+}

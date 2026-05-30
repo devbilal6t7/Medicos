@@ -1,0 +1,117 @@
+{
+  "subject": "Physics",
+  "durationMinutes": 10,
+  "totalQuestions": 10,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the SI unit of force?",
+      "options": {
+        "A": "Joule",
+        "B": "Newton",
+        "C": "Pascal",
+        "D": "Watt"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "question": "Speed is defined as?",
+      "options": {
+        "A": "Distance / Time",
+        "B": "Force × Time",
+        "C": "Mass × Velocity",
+        "D": "Work / Time"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 3,
+      "question": "Who discovered gravity?",
+      "options": {
+        "A": "Einstein",
+        "B": "Galileo",
+        "C": "Newton",
+        "D": "Tesla"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 4,
+      "question": "Unit of power is?",
+      "options": {
+        "A": "Newton",
+        "B": "Joule",
+        "C": "Watt",
+        "D": "Volt"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "question": "Light travels fastest in?",
+      "options": {
+        "A": "Water",
+        "B": "Glass",
+        "C": "Vacuum",
+        "D": "Air"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 6,
+      "question": "SI unit of energy?",
+      "options": {
+        "A": "Watt",
+        "B": "Newton",
+        "C": "Joule",
+        "D": "Ampere"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Acceleration due to gravity on Earth is?",
+      "options": {
+        "A": "9.8 m/s²",
+        "B": "5 m/s²",
+        "C": "15 m/s²",
+        "D": "2 m/s²"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Which is a scalar quantity?",
+      "options": {
+        "A": "Velocity",
+        "B": "Force",
+        "C": "Acceleration",
+        "D": "Mass"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "id": 9,
+      "question": "Unit of current?",
+      "options": {
+        "A": "Ampere",
+        "B": "Volt",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 10,
+      "question": "Device used to measure temperature?",
+      "options": {
+        "A": "Barometer",
+        "B": "Thermometer",
+        "C": "Ammeter",
+        "D": "Voltmeter"
+      },
+      "correctAnswer": "B"
+    }
+  ]
+}

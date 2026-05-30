@@ -1,0 +1,117 @@
+{
+  "subject": "Chemistry",
+  "durationMinutes": 10,
+  "totalQuestions": 10,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Chemical symbol of Gold?",
+      "options": {
+        "A": "Ag",
+        "B": "Au",
+        "C": "Go",
+        "D": "Gd"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "question": "H2O is?",
+      "options": {
+        "A": "Hydrogen",
+        "B": "Oxygen",
+        "C": "Water",
+        "D": "Acid"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 3,
+      "question": "pH of pure water?",
+      "options": {
+        "A": "7",
+        "B": "5",
+        "C": "10",
+        "D": "2"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 4,
+      "question": "Atomic number of Carbon?",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "6",
+        "D": "14"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "question": "NaCl is?",
+      "options": {
+        "A": "Sugar",
+        "B": "Salt",
+        "C": "Acid",
+        "D": "Base"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 6,
+      "question": "Gas essential for combustion?",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Hydrogen",
+        "C": "Oxygen",
+        "D": "Helium"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Chemical formula of methane?",
+      "options": {
+        "A": "CH4",
+        "B": "CO2",
+        "C": "H2O",
+        "D": "NH3"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Smallest particle of an element?",
+      "options": {
+        "A": "Molecule",
+        "B": "Atom",
+        "C": "Cell",
+        "D": "Electron"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 9,
+      "question": "Acid turns blue litmus?",
+      "options": {
+        "A": "Green",
+        "B": "Yellow",
+        "C": "Red",
+        "D": "White"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 10,
+      "question": "Chemical symbol of Oxygen?",
+      "options": {
+        "A": "Ox",
+        "B": "O",
+        "C": "Og",
+        "D": "On"
+      },
+      "correctAnswer": "B"
+    }
+  ]
+}
